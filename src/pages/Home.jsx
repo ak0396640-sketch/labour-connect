@@ -158,7 +158,7 @@ export default function Home() {
         ) : (
           <>
           {profile?.role === 'admin' && (
-  <Link to="/admin" className="block text-center bg-gray-800 text-white py-3 rounded-xl">
+  <Link to="/admin" className="block text-center bg-gray-800 text-white font-semibold py-3 rounded-xl shadow">
     🛡️ Admin panel
   </Link>
 )}
